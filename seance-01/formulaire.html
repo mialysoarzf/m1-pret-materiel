@@ -3,17 +3,19 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Équipements | Prêt de matériel</title>
+  <title>Nouveau prêt | Prêt de matériel</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
 </head>
 <body>
-  <thead>
+  <header>
     <h1>Prêt de matériel</h1>
     <nav>
       <a href="index.html">Accueil</a>
       <a href="liste.html">Équipements</a>
       <a href="formulaire.html">Nouveau prêt</a>
     </nav>
-  </thead>
+  </header>
 
   <main>
     <h2>Nouveau prêt</h2>
@@ -23,16 +25,19 @@
         <input type="text" id="emprunteur" name="nom_emprunteur" required>
 
         <label for="email">E-mail</label>
-        <input type="mail" id="email" name="email" required>
+        <input type="email" id="email" name="email" required>
 
         <label for="equipement">Équipement</label>
         <select id="equipement" name="equipement">
             <option value="VP-001">Vidéoprojecteur</option>
+            <option value="STB-001">Stabilisateur</option>
+            <option value="MC-001">Micro</option>
+            <option value="TV-001">Televiseur</option>
             <!-- compléter avec vos équipements -->
         </select>
 
         <label for="date_sortie">Date de sortie</label>
-        <input type="___" id="date_sortie" name="date_sortie" required>
+        <input type="date" id="date_sortie" name="date_sortie" required>
 
         <label for="date_retour">Retour prévu</label>
         <input type="date" id="date_retour" name="date_retour" required>
@@ -40,12 +45,15 @@
         <label for="remarques">Remarques</label>
         <textarea id="remarques" name="remarques" rows="3"></textarea>
 
-        <button type="___">Enregistrer le prêt</button>
+        <button type="submit">Enregistrer le prêt</button>
     </form>
   </main>
 
   <footer>
     <p>© 2026 ITUniversity</p>
   </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
+

@@ -33,7 +33,7 @@ Une ligne par étape, remplie pendant le travail.
 | Heure | Partie | Actions réalisées | Difficulté rencontrée | Solution trouvée |
 |---|---|---|---|---|
 | 6h30| 1 |Completer les blocs manquantes |Essayer de m'en souvenir, et me rappeler des usages | J'ai cree des documentations intuitives et me suis documenter ensuite|
-| | 2 | | | |
+| 7h20| 2 | Completer et tester|Faute de nommenclature (sur l'input type email) |Ajouter le "e" des minutes plus tard apres le test |
 | | 3 | | | |
 | | 4 | | | |
 | | 5 | | | |
@@ -47,7 +47,7 @@ Une ligne par étape, remplie pendant le travail.
 
 **Partie 2 : quelle différence entre `id` et `name` ? Laquelle servira à PHP ?**
 
-> Réponse :
+> Réponse : La difference est que "id" est utilise pour identifier un element de maniere unique dans la page HTML et 'name' juste pour nommer la donnee qui sera envoyer au formulaire .
 
 **Partie 4 : à quelle largeur la navigation se replie-t-elle ? Quelle classe commande ce seuil ?**
 
