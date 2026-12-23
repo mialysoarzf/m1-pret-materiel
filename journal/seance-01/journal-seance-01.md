@@ -32,7 +32,7 @@ Une ligne par étape, remplie pendant le travail.
 
 | Heure | Partie | Actions réalisées | Difficulté rencontrée | Solution trouvée |
 |---|---|---|---|---|
-| | 1 | | | |
+| 6h30| 1 |Completer les blocs manquantes |Essayer de m'en souvenir, et me rappeler des usages | J'ai cree des documentations intuitives et me suis documenter ensuite|
 | | 2 | | | |
 | | 3 | | | |
 | | 4 | | | |
@@ -43,7 +43,7 @@ Une ligne par étape, remplie pendant le travail.
 
 **Partie 1 : à quoi sert `meta viewport` ? Pourquoi séparer `thead` et `tbody` ?**
 
-> Réponse :
+> Réponse : Il sert a controle la dimesion de la page et la mise en ecart des ecrans(utile pour le "responsive design"). On les separe parce que ca facilite le style et l'impression de la page, rends l'HTML sementique.
 
 **Partie 2 : quelle différence entre `id` et `name` ? Laquelle servira à PHP ?**
 
@@ -61,13 +61,14 @@ Un bloc par échange. Si aucune IA n'est utilisée, écrivez « aucun usage » e
 
 ### Échange n° 1
 
-- **Partie / niveau** :
-- **Essai seul avant le prompt** (durée, résultat) :
-- **Prompt envoyé** :
-- **Réponse retenue** (résumé) :
-- **Réponse rejetée ou modifiée**, avec la raison :
-- **Vérification effectuée** (documentation, test dans le navigateur, validateur) :
-- **Apprentissage** (une phrase, avec vos mots) :
+- **Partie / niveau** :1
+- **Essai seul avant le prompt** (durée, résultat) : 20 min, sans erreur lorsque j'ai complete le fichier(je sentais que je maitrisais pas exactement ou que c'etait pas ancree dans ma memoire donc je me suis documente une fois l'essai solo fini)
+- **Prompt envoyé** : <!DOCTYPE html>
+Peux tu m'indiquer l'utilite de chacun de ses elements ainsi que en quoi est ce que je dois l'utiliser et pourquoi le faire, donne moi son utilite specifique et mets tes explications dans un .md
+- **Réponse retenue** (résumé) : Explication de chaque element de l'entete d'un code html et de son usage clair et la raison de pourquoi c'est toujours la
+- **Réponse rejetée ou modifiée**, avec la raison : aucune
+- **Vérification effectuée** (documentation, test dans le navigateur, validateur) : me rappeler de pourquoi exactement je dois ecrire ceci et cela, aucun usage, aucun usage
+- **Apprentissage** (une phrase, avec vos mots) : J'ai appris que la langue etait a definir et que ca avait un sens, ainsi j'ai compris pourquoi on utilise UTF-8 (pour que la page accepte les caracteres specifiques comme les accents), que le meta-viewreport servait a maintenir le site l'affichage du site selon chaque ecran peu importe sa dimension, 
 
 ### Échange n° 2
 
